@@ -29165,6 +29165,22 @@ Te powiązania zostają w stanie pokoju. Jeśli chcesz kontynuować w następcy,
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <source>Replying</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Chat · Replying</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select the destination after keyboard reply jumps</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Skip the replies popup when there is only one reply</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
         <location filename="../qml/SettingsScreen.qml" line="+75"/>
         <location line="+12162"/>
         <source>Show</source>
@@ -36036,6 +36052,30 @@ Uwaga: import kluczy nie weryfikuje tej sesji.</translation>
 <context>
     <name>ShortcutRegistry</name>
     <message>
+        <source>Go to the message this replies to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Replies popup</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Select the previous reply</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Select the next reply</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Close the replies popup</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Show replies to the selected message</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../src/app/ShortcutRegistry.cpp" line="+479"/>
         <source>Application</source>
         <translation>Aplikacja</translation>
@@ -36869,6 +36909,14 @@ Uwaga: import kluczy nie weryfikuje tej sesji.</translation>
 </context>
 <context>
     <name>ShortcutRow</name>
+    <message>
+        <source>Works only when the selected message is a reply. Jumps to the message it quotes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Opens the loaded replies to the selected message. In Settings → Chat → Replying, you can skip the popup for a single reply or select the destination after jumping.</source>
+        <translation type="unfinished"></translation>
+    </message>
     <message>
         <location filename="../qml/ShortcutRow.qml" line="+156"/>
         <source>Works only while you are not typing in a text field.</source>
